@@ -1,0 +1,2 @@
+# SmokeDetector
+School project
